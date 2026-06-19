@@ -1,0 +1,34 @@
+Introduction
+Objective of assignment
+City selected
+Segment selected
+Sources Used
+Company websites
+LinkedIn
+MCA
+BSE SME
+Industry directories
+Trade exhibitions
+Research Process
+
+Example:
+
+1. Created initial list of 80 companies
+2. Applied Producer filter
+3. Applied India presence filter
+4. Collected founder information
+5. Evaluated C3-C8 criteria
+6. Calculated Federer scores
+7. Selected top 25 companies
+Key Learnings
+
+Example:
+
+Many companies failed due to:
+- Being traders
+- Being CROs instead of manufacturers
+- Lack of systems maturity
+- Revenue above ₹500Cr
+Challenges Faced
+Revenue information unavailable for many private companies.
+Founder background required multiple sources.
